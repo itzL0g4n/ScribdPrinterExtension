@@ -1,0 +1,30 @@
+body {
+  width: 250px;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+button {
+  padding: 10px;
+  background-color: #4285f4;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: default;
+}
+
+button:hover:not(:disabled) {
+  background-color: #357ae8;
+}

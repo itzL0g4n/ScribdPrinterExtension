@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Scribd Printer",
+  "version": "1.0",
+  "description": "Converts Scribd document URLs to embed URLs and prepares them for printing.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "*://*.scribd.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.jpg",
+      "48": "icon.jpg",
+      "128": "icon.jpg"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.scribd.com/embeds/*/content*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
